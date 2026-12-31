@@ -1,0 +1,13 @@
+{
+  "name": "grill-to-goal",
+  "displayName": "Grill-to-Goal",
+  "version": "1.0.0",
+  "homepage": "https://github.com/xnickleonardx-droid/grill-to-goal",
+  "repository": "https://github.com/xnickleonardx-droid/grill-to-goal",
+  "description": "Define any goal through a structured /grill-me interview (Gate 1), plan adaptive single or parallel execution with a read-only Architect (Gate 2), then autonomously build, verify, and loop via run_workflow until two independent blind adversarial critics score every parameter 9/10 or higher.",
+  "suggestedPrompts": [
+    "Use grill-to-goal to design and build a new feature in this workspace",
+    "/grill-to-goal — help me define a complete spec and autonomously build it to 9/10+",
+    "Grill me on requirements first, lock a rubric and plan, then run an autonomous build-and-critique loop"
+  ]
+}
